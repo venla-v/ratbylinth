@@ -1,0 +1,548 @@
+fileFormatVersion: 2
+guid: 1a81983243a2e394babd1e760cb4bcce
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1369813818291051326
+    second: cheeseanim6_0
+  - first:
+      213: 2544808534109347651
+    second: cheeseanim6_1
+  - first:
+      213: 1929882685440351953
+    second: cheeseanim6_2
+  - first:
+      213: -7478870728878872556
+    second: cheeseanim6_3
+  - first:
+      213: -3564213804966192326
+    second: cheeseanim6_4
+  - first:
+      213: -3953817155677161163
+    second: cheeseanim6_5
+  - first:
+      213: -7727992794406726736
+    second: cheeseanim6_6
+  - first:
+      213: 1871724567379210371
+    second: cheeseanim6_7
+  - first:
+      213: 3911445406486071948
+    second: cheeseanim6_8
+  - first:
+      213: -7080172177486168726
+    second: cheeseanim6_9
+  - first:
+      213: -3227086926659920812
+    second: cheeseanim6_10
+  - first:
+      213: 5253479634926600151
+    second: cheeseanim6_11
+  - first:
+      213: -8900105774516782096
+    second: cheeseanim6_12
+  - first:
+      213: 1274887290781873899
+    second: cheeseanim6_13
+  - first:
+      213: 3638775215913926396
+    second: cheeseanim6_14
+  - first:
+      213: 7389951169528970371
+    second: cheeseanim6_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cheeseanim6_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 0
+        width: 701
+        height: 661
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c4275007917dfce0800000000000000
+      internalID: -1369813818291051326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeseanim6_1
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 599
+        width: 102
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34f58f8f0e9f05320800000000000000
+      internalID: 2544808534109347651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeseanim6_2
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 519
+        width: 62
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1de59d3d31258ca10800000000000000
+      internalID: 1929882685440351953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeseanim6_3
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 559
+        width: 62
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 418ab1462b6b53890800000000000000
+      internalID: -7478870728878872556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeseanim6_4
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 559
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b527bad6e598ec0800000000000000
+      internalID: -3564213804966192326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeseanim6_5
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 379
+        width: 22
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5397401ce383129c0800000000000000
+      internalID: -3953817155677161163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeseanim6_6
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 459
+        width: 202
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3db968f77a0c490800000000000000
+      internalID: -7727992794406726736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeseanim6_7
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 399
+        width: 42
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3807204c393b9f910800000000000000
+      internalID: 1871724567379210371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeseanim6_8
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 439
+        width: 22
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8a8feb9fde384630800000000000000
+      internalID: 3911445406486071948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeseanim6_9
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 339
+        width: 22
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d355cbaec2ebd90800000000000000
+      internalID: -7080172177486168726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeseanim6_10
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 179
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45cd02db9851733d0800000000000000
+      internalID: -3227086926659920812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeseanim6_11
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 119
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df7c82d4eb18e840800000000000000
+      internalID: 5253479634926600151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeseanim6_12
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 19
+        width: 102
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb368ee3f87c7480800000000000000
+      internalID: -8900105774516782096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeseanim6_13
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 59
+        width: 122
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6b6bf7c3f41b110800000000000000
+      internalID: 1274887290781873899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeseanim6_14
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 119
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe7b02a7c68f7230800000000000000
+      internalID: 3638775215913926396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeseanim6_15
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 39
+        width: 162
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38cb14f5f616e8660800000000000000
+      internalID: 7389951169528970371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5693fa6c53f4f3f4b86908af4e9cf2d2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cheeseanim6_0: -1369813818291051326
+      cheeseanim6_1: 2544808534109347651
+      cheeseanim6_10: -3227086926659920812
+      cheeseanim6_11: 5253479634926600151
+      cheeseanim6_12: -8900105774516782096
+      cheeseanim6_13: 1274887290781873899
+      cheeseanim6_14: 3638775215913926396
+      cheeseanim6_15: 7389951169528970371
+      cheeseanim6_2: 1929882685440351953
+      cheeseanim6_3: -7478870728878872556
+      cheeseanim6_4: -3564213804966192326
+      cheeseanim6_5: -3953817155677161163
+      cheeseanim6_6: -7727992794406726736
+      cheeseanim6_7: 1871724567379210371
+      cheeseanim6_8: 3911445406486071948
+      cheeseanim6_9: -7080172177486168726
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
