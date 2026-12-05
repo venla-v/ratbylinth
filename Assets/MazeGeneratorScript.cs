@@ -17,6 +17,7 @@ public class MazeGenerator : MonoBehaviour
     public float cellSize = 2f;
     public int cheeseAmount;
     public GameObject cheesePrefab;
+    public GameObject currentPlayer;
 
     private List<GameObject> spawnedCheese = new List<GameObject>();
 
@@ -142,10 +143,11 @@ public class MazeGenerator : MonoBehaviour
         }
 
         // Spawn player at random position
-        GameObject player = GameObject.FindGameObjectWithTag("Player");
+        GameObject player = currentPlayer != null ? currentPlayer : GameObject.FindGameObjectWithTag("Player");
         if (player != null)
         {
             player.transform.position = GetRandomPathPosition();
+            Physics2D.SyncTransforms();
         }
         else
         {

@@ -16,6 +16,12 @@ public class CheeseScript : MonoBehaviour
     void Start()
     {
         logic = GameObject.FindGameObjectWithTag("Logic").GetComponent<LogicScript>();
+
+        if (logic != null && logic.rat != null)
+        {
+            rat = logic.rat;
+        }
+
         // Store the starting position of the cheese
         startPosition = transform.position;
     }
