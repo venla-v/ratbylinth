@@ -82,7 +82,7 @@ public class StartMenuController : MonoBehaviour
             audioMenu.Pause();
             audioSelect.time = 0.3f;
             audioSelect.Play();
-            yield return new WaitForSeconds(audioSelect.clip.length - 1f);
+            yield return new WaitForSeconds(audioSelect.clip.length - 1.2f);
         }
 
         SceneManager.LoadScene("GameScene");
@@ -99,7 +99,7 @@ public class StartMenuController : MonoBehaviour
         {
             audioSelect.time = 0.3f;
             audioSelect.Play();
-            yield return new WaitForSeconds(audioSelect.clip.length - 1f);
+            yield return new WaitForSeconds(audioSelect.clip.length - 1.7f);
         }
 
         optionsScreen.SetActive(true);
@@ -124,7 +124,7 @@ public class StartMenuController : MonoBehaviour
         audioSelect.time = 0.3f;
         audioSelect.Play();
 
-        yield return new WaitForSeconds(audioSelect.clip.length - 1f);
+        yield return new WaitForSeconds(audioSelect.clip.length - 1.7f);
     }
 
 
@@ -141,7 +141,7 @@ public class StartMenuController : MonoBehaviour
         {
             audioSelect.time = 0.3f;
             audioSelect.Play();
-            yield return new WaitForSeconds(audioSelect.clip.length - 1f);
+            yield return new WaitForSeconds(audioSelect.clip.length - 1.7f);
         }
 
         optionsScreen.SetActive(false);
@@ -159,7 +159,7 @@ public class StartMenuController : MonoBehaviour
         {
             audioSelect.time = 0.3f;
             audioSelect.Play();
-            yield return new WaitForSeconds(audioSelect.clip.length - 1f);
+            yield return new WaitForSeconds(audioSelect.clip.length - 1.2f);
         }
 
 #if UNITY_EDITOR

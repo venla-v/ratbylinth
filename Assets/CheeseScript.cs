@@ -12,6 +12,7 @@ public class CheeseScript : MonoBehaviour
     public PlayerMovement rat;
 
     public AudioSource audioEating;
+    private bool isCollected = false;
 
     void Start()
     {
@@ -36,9 +37,14 @@ public class CheeseScript : MonoBehaviour
 
     // Detect collision with the player
     private void OnTriggerEnter2D(Collider2D collision)
-    {
+    {   
+        if (isCollected) return;
+
         if (collision.gameObject.layer == 3)
-        {
+        {   
+            isCollected = true;
+            GetComponent<Collider2D>().enabled = false;
+
             cheeseAnimator.SetTrigger("IsEaten");
             logic.addScore(1);
             rat.ratIsAlive = false;

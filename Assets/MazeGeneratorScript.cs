@@ -16,7 +16,10 @@ public class MazeGenerator : MonoBehaviour
     private Vector2 _currentTile;
     public float cellSize = 2f;
     public int cheeseAmount;
+    public int poisonAmount;
     public GameObject cheesePrefab;
+
+    public GameObject poisonPrefab;
     public GameObject currentPlayer;
 
     private List<GameObject> spawnedCheese = new List<GameObject>();
@@ -142,11 +145,17 @@ public class MazeGenerator : MonoBehaviour
             }
         }
 
+        // Making sure player,  cheese and poison are not spawned at the same position by storing used positions
+        List<Vector3> usedPositions = new List<Vector3>();
+
         // Spawn player at random position
         GameObject player = currentPlayer != null ? currentPlayer : GameObject.FindGameObjectWithTag("Player");
         if (player != null)
-        {
-            player.transform.position = GetRandomPathPosition();
+        {   
+            Vector3 playerPosition = GetRandomPathPosition();
+            usedPositions.Add(playerPosition);
+            
+            player.transform.position = playerPosition;
             Physics2D.SyncTransforms();
         }
         else
@@ -155,13 +164,12 @@ public class MazeGenerator : MonoBehaviour
         }
 
         GameObject cheesePrefab = GameObject.FindGameObjectWithTag("Cheese");
+    
+        
 
         // Add cheese
         if (cheesePrefab != null)
         {
-            // Making sure cheese are not spawned at the same position by storing used positions
-            List<Vector3> usedPositions = new List<Vector3>();
-
             for (int i = 0; i < cheeseAmount; i++)
             {
                 Vector3 newPosition = GetRandomPathPosition();
@@ -191,6 +199,42 @@ public class MazeGenerator : MonoBehaviour
         else
         {
             Debug.LogError("Cheese prefab not assigned in MazeGenerator!");
+        }
+
+        GameObject poisonPrefab = GameObject.FindGameObjectWithTag("Poison");
+
+        // Add cheese
+        if (poisonPrefab != null)
+        {
+            for (int i = 0; i < poisonAmount; i++)
+            {
+                Vector3 newPosition = GetRandomPathPosition();
+
+                // Keep trying until we find a unique position
+                int attempts = 0;
+                while (usedPositions.Contains(newPosition) && attempts < 100)
+                {
+                    newPosition = GetRandomPathPosition();
+                    attempts++;
+                }
+
+                // If unique position is found, spawn the cheese
+                if (!usedPositions.Contains(newPosition))
+                {
+                    GameObject newPoison = Instantiate(poisonPrefab);
+                    newPoison.transform.position = newPosition;
+                    spawnedCheese.Add(newPoison);
+                    usedPositions.Add(newPosition);
+                }
+                else
+                {
+                    Debug.LogWarning("Could not find unique position for poison after 100 attempts");
+                }
+            }
+        }
+        else
+        {
+            Debug.LogError("Poison prefab not assigned in MazeGenerator!");
         }
     }
 

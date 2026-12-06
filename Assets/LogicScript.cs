@@ -27,8 +27,10 @@ public class LogicScript : MonoBehaviour
     public CinemachineCamera cameraRat;
 
     public GameObject pauseScreen;
-
     public GameObject pauseButton;
+    public GameObject lostScreen;
+
+    
 
     void Awake()
     {
@@ -106,7 +108,7 @@ public class LogicScript : MonoBehaviour
         audioSelect.time = 0.3f;
         audioSelect.Play();
 
-        yield return new WaitForSeconds(audioSelect.clip.length - 1f);
+        yield return new WaitForSeconds(audioSelect.clip.length - 1.7f);
     }
 
 
@@ -134,7 +136,7 @@ public class LogicScript : MonoBehaviour
         {
             audioSelect.time = 0.3f;
             audioSelect.Play();
-            yield return new WaitForSeconds(audioSelect.clip.length - 1f);
+            yield return new WaitForSeconds(audioSelect.clip.length - 1.7f);
         }
 
         rat.ratIsAlive = false;
@@ -154,7 +156,7 @@ public class LogicScript : MonoBehaviour
         {
             audioSelect.time = 0.3f;
             audioSelect.Play();
-            yield return new WaitForSeconds(audioSelect.clip.length - 1f);
+            yield return new WaitForSeconds(audioSelect.clip.length - 1.7f);
         }
 
         pauseScreen.SetActive(false);
@@ -174,17 +176,19 @@ public class LogicScript : MonoBehaviour
         {
             audioSelect.time = 0.3f;
             audioSelect.Play();
-            yield return new WaitForSeconds(audioSelect.clip.length - 1f);
+            yield return new WaitForSeconds(audioSelect.clip.length - 1.7f);
         }
 
         playerScore = 0;
         scoreText.text = playerScore.ToString() + "/3";
         gameWonScreen.SetActive(false);
-        
+        lostScreen.SetActive(false);
 
         // Reset the maze
         MazeGenerator.Instance.ResetMaze();
+        pauseButton.SetActive(true);
 
+        rat.ResetAnimation();
         rat.ratIsAlive = true;
     }
 
@@ -193,6 +197,7 @@ public class LogicScript : MonoBehaviour
     {
         gameWonScreen.SetActive(true);
         rat.ratIsAlive = false;
+        pauseButton.SetActive(false);
 
         if (soundOn) {
             audioWin.Play();
@@ -210,7 +215,7 @@ public class LogicScript : MonoBehaviour
             audioGame.Pause();
             audioSelect.time = 0.3f;
             audioSelect.Play();
-            yield return new WaitForSeconds(audioSelect.clip.length - 1f);
+            yield return new WaitForSeconds(audioSelect.clip.length - 1.2f);
         }
 
         SceneManager.LoadScene("StartScene");

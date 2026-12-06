@@ -24,10 +24,37 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
+    public void IsDying()
+    {
+        animator.SetTrigger("IsDying");
+    }
+
+    
+    public void ResetAnimation()
+    {
+        if (animator != null)
+        {
+            animator.Rebind();
+            animator.Update(0f);
+        }
+    }
+    
     // Moving the rat based on keyboard input
     void Update()
     {
         Vector2 move = Vector2.zero;
+
+        if (!ratIsAlive)
+        {
+            rb.linearVelocity = Vector2.zero;
+
+            if (audioWalkingRat != null && audioWalkingRat.isPlaying)
+            {
+                audioWalkingRat.Pause();
+            }
+
+            return;
+        }
 
         if (ratIsAlive && Keyboard.current.wKey.isPressed) 
         {
